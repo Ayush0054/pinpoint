@@ -1,0 +1,15 @@
+PRODUCT_NAME = Pinpoint
+PRODUCT_BUNDLE_IDENTIFIER = local.pinpoint.desktop
+MACOSX_DEPLOYMENT_TARGET = 14.0
+SDKROOT = macosx
+SWIFT_VERSION = 5.0
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+CODE_SIGN_ENTITLEMENTS = Pinpoint.entitlements
+ENABLE_APP_SANDBOX = YES
+ENABLE_HARDENED_RUNTIME = YES
+GENERATE_INFOPLIST_FILE = YES
+INFOPLIST_KEY_LSUIElement = YES
+INFOPLIST_KEY_NSCameraUsageDescription = Pinpoint uses your camera to detect pinches and your selected aiming method (finger, eyes or shoulders). Frames stay on this Mac until discarded.
+CURRENT_PROJECT_VERSION = 2
+MARKETING_VERSION = 0.2

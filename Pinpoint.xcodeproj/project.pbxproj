@@ -1,0 +1,138 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		110000000000000000000001 /* PinpointApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000001; };
+		110000000000000000000002 /* HandCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000002; };
+		110000000000000000000003 /* Pinch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000003; };
+		110000000000000000000004 /* Marker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000004; };
+		110000000000000000000007 /* PointingModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12000000000000000000000A; };
+		110000000000000000000006 /* Gaze.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000009; };
+		110000000000000000000005 /* PhysicalInput.swift in Sources */ = {isa = PBXBuildFile; fileRef = 120000000000000000000008; };
+
+		120000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinpointApp.swift; sourceTree = "<group>"; };
+		120000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandCamera.swift; sourceTree = "<group>"; };
+		120000000000000000000003 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pinch.swift; sourceTree = "<group>"; };
+		120000000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Marker.swift; sourceTree = "<group>"; };
+		12000000000000000000000A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PointingModel.swift; sourceTree = "<group>"; };
+		120000000000000000000009 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gaze.swift; sourceTree = "<group>"; };
+		120000000000000000000008 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicalInput.swift; sourceTree = "<group>"; };
+		120000000000000000000005 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Pinpoint.xcconfig; sourceTree = "<group>"; };
+		120000000000000000000006 = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Pinpoint.entitlements; sourceTree = "<group>"; };
+		120000000000000000000007 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Pinpoint.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		130000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				130000000000000000000002 /* Source */,
+				120000000000000000000005 /* Pinpoint.xcconfig */,
+				120000000000000000000006 /* Pinpoint.entitlements */,
+				130000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		130000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				120000000000000000000001,
+				120000000000000000000002,
+				120000000000000000000003,
+				120000000000000000000004,
+				12000000000000000000000A,
+				120000000000000000000009,
+				120000000000000000000008,
+			);
+			path = Source;
+			sourceTree = "<group>";
+		};
+		130000000000000000000003 = {
+			isa = PBXGroup;
+			children = (120000000000000000000007,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+
+		140000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				110000000000000000000001,
+				110000000000000000000002,
+				110000000000000000000003,
+				110000000000000000000004,
+				110000000000000000000007,
+				110000000000000000000006,
+				110000000000000000000005,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		140000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		150000000000000000000001 /* Pinpoint */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 160000000000000000000002;
+			buildPhases = (140000000000000000000001, 140000000000000000000002,);
+			buildRules = ();
+			dependencies = ();
+			name = Pinpoint;
+			productName = Pinpoint;
+			productReference = 120000000000000000000007;
+			productType = "com.apple.product-type.application";
+		};
+		150000000000000000000002 /* Project */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; };
+			buildConfigurationList = 160000000000000000000001;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = 130000000000000000000001;
+			productRefGroup = 130000000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (150000000000000000000001,);
+		};
+		160000000000000000000001 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (170000000000000000000001, 170000000000000000000002,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		160000000000000000000002 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (170000000000000000000003, 170000000000000000000004,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		170000000000000000000001 = {
+			isa = XCBuildConfiguration;
+			buildSettings = { SDKROOT = macosx; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ONLY_ACTIVE_ARCH = YES; };
+			name = Debug;
+		};
+		170000000000000000000002 = {
+			isa = XCBuildConfiguration;
+			buildSettings = { SDKROOT = macosx; SWIFT_OPTIMIZATION_LEVEL = "-O"; };
+			name = Release;
+		};
+		170000000000000000000003 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 120000000000000000000005;
+			buildSettings = {};
+			name = Debug;
+		};
+		170000000000000000000004 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 120000000000000000000005;
+			buildSettings = {};
+			name = Release;
+		};
+	};
+	rootObject = 150000000000000000000002;
+}
